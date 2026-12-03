@@ -1,0 +1,10 @@
+﻿I'm sorry, but errors were detected in your script. Please correct the
+errors listed below, and try again.
+
+
+File "game/script.rpy", line 3: end of line expected.
+    show image bg = im.Scale("images/bg.jpg", 1980, 1080)
+                  ^
+
+Ren'Py Version: Ren'Py 8.6.2.26112614
+Thu Dec  3 17:46:30 2026
